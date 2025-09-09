@@ -3,21 +3,21 @@
   <groupId>org.springframework.integration</groupId>
   <artifactId>spring-integration-bom</artifactId>
   <versioning>
-    <lastUpdated>20250906125335</lastUpdated>
+    <lastUpdated>20250907052246</lastUpdated>
     <snapshot>
-      <timestamp>20250906.125225</timestamp>
-      <buildNumber>214</buildNumber>
+      <timestamp>20250907.051653</timestamp>
+      <buildNumber>215</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>7.0.0-20250906.125225-214</value>
-        <updated>20250906125225</updated>
+        <value>7.0.0-20250907.051653-215</value>
+        <updated>20250907051653</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>7.0.0-20250906.125225-214</value>
-        <updated>20250906125225</updated>
+        <value>7.0.0-20250907.051653-215</value>
+        <updated>20250907051653</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

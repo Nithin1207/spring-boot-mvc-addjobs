@@ -3,31 +3,31 @@
   <groupId>org.springframework.pulsar</groupId>
   <artifactId>spring-pulsar-bom</artifactId>
   <versioning>
-    <lastUpdated>20250906112834</lastUpdated>
+    <lastUpdated>20250907113246</lastUpdated>
     <snapshot>
-      <timestamp>20250906.112520</timestamp>
-      <buildNumber>92</buildNumber>
+      <timestamp>20250907.112655</timestamp>
+      <buildNumber>93</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom.asc</extension>
-        <value>2.0.0-20250906.112520-92</value>
-        <updated>20250906112520</updated>
+        <value>2.0.0-20250907.112655-93</value>
+        <updated>20250907112655</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>2.0.0-20250906.112520-92</value>
-        <updated>20250906112520</updated>
+        <value>2.0.0-20250907.112655-93</value>
+        <updated>20250907112655</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module.asc</extension>
-        <value>2.0.0-20250906.112520-92</value>
-        <updated>20250906112520</updated>
+        <value>2.0.0-20250907.112655-93</value>
+        <updated>20250907112655</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>2.0.0-20250906.112520-92</value>
-        <updated>20250906112520</updated>
+        <value>2.0.0-20250907.112655-93</value>
+        <updated>20250907112655</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
